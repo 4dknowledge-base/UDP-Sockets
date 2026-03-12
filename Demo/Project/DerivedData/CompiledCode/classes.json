@@ -1,0 +1,121 @@
+{
+	"PeerDiscovery": {
+		"functions": {
+			"_initSockets": 2147483632,
+			"sendAnnouncement": 2147483631,
+			"sendProbe": 2147483630,
+			"onData": 2147483629,
+			"addOrRefreshPeer": 2147483628,
+			"removePeerById": 2147483627,
+			"prunePeers": 2147483626,
+			"stop": 2147483625,
+			"getPeers": 2147483624,
+			"start": 2147483623
+		},
+		"properties": {
+			"listener": {
+				"name": "",
+				"fo": 1709,
+				"className": "UDPSocket",
+				"componentName": "",
+				"content": {}
+			},
+			"sender": {
+				"name": "",
+				"fo": 1709,
+				"className": "UDPSocket",
+				"componentName": "",
+				"content": {}
+			},
+			"discoveryPort": {
+				"name": "",
+				"fo": 283,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"broadcastAddress": {
+				"name": "",
+				"fo": 284,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"peers": {
+				"name": "",
+				"fo": 1488,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"myInfo": {
+				"name": "",
+				"fo": 1216,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"peerTTL": {
+				"name": "",
+				"fo": 283,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"running": {
+				"name": "",
+				"fo": 305,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"logText": {
+				"name": "",
+				"fo": 284,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"probeInterval": {
+				"name": "",
+				"fo": 283,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			},
+			"closingSignal": {
+				"name": "",
+				"fo": 1709,
+				"className": "Signal",
+				"componentName": "",
+				"content": {}
+			}
+		},
+		"shared": true,
+		"constructorID": 2147483633
+	},
+	"Window": {
+		"functions": {
+			"setDemoWindow": {
+				"id": 2147483635,
+				"shared": true
+			},
+			"closeDemoWindow": {
+				"id": 2147483613,
+				"shared": true
+			}
+		},
+		"properties": {
+			"demoWindow": {
+				"name": "",
+				"fo": 283,
+				"className": "",
+				"componentName": "",
+				"content": {}
+			}
+		},
+		"shared": true,
+		"singleton": true,
+		"constructorID": 2147483636
+	}
+}
